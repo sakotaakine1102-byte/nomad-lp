@@ -354,6 +354,27 @@ a:focus-visible,
   border-radius: 2px;
 }
 .course__fig img { width: 100%; height: 100%; object-fit: cover; }
+
+/* コースの図（図形と文字で作った図） */
+.course__fig--chart { border: 1px solid var(--line); }
+.course-chart { display: block; width: 100%; height: 100%; }
+.course-chart .chart-label {
+  font-family: var(--hand);
+  font-weight: 600;
+  font-size: 19px;
+  fill: var(--pen);
+}
+.course-chart .chart-hand {
+  font-family: var(--hand);
+  font-weight: 600;
+  fill: var(--ink);
+}
+.course-chart .chart-sub { fill: var(--sub); }
+.course-chart .chart-body {
+  font-family: var(--body);
+  font-weight: 500;
+  fill: var(--ink);
+}
 .course__name {
   font-family: var(--hand);
   font-weight: 600;
